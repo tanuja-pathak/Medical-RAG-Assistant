@@ -1,0 +1,24 @@
+# ── Core RAG ──────────────────────────────────────────────────────────────────
+langchain==0.3.25
+langchain-community==0.3.23
+langchain-huggingface==0.1.2
+
+# ── Embeddings + LLM (runs locally, zero API key needed) ──────────────────────
+sentence-transformers==3.0.1
+transformers==4.43.3
+torch==2.3.1
+torchvision==0.18.1       # must match torch==2.1.0
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+faiss-cpu==1.8.0
+
+# ── PDF parsing ───────────────────────────────────────────────────────────────
+pypdf==4.3.1
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+gradio==5.9.1
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+huggingface-hub==0.23.4
+accelerate==0.33.0
+numpy==1.26.4
